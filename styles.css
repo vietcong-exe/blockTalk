@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: white;
+}
+
+.container {
+    height: 50px;
+    background-color: #6F4E37;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#image1 {
+    position: absolute;
+    right: 0;
+    margin-right: 10px;
+    fill: white;
+}
+
+#image1:hover {
+    content: url("assets/user_hovered.png");
+    transform: scale(0.9);
+}
+
+.welcome {
+    display: flex;
+    margin-right: auto;
+    margin-left: auto;
+    font-family:monospace
+}
+
+.customize {
+    position: absolute;
+    left: 0;
+    margin-left: 10px;
+}
+
+.iconPage {
+    position: absolute;
+    left: 0;
+    margin-left: 80px;
+}
+
+.iconPage:hover {
+    content: url("assets/home_hovered.png");
+    transform: scale(0.9);
+}
+
+.customize:hover {
+    content: url("assets/custom_hovered.png");
+    transform: scale(0.9);
+}
+
+button {
+    background-color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 20px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #4a3a2a;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+}
+#containerItems {
+    height: 500px;
+    width: 900px;
+    background: #967969;
+    border-radius: 10px;
+    border: 3px solid #80461B; 
+    margin: 50px auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);  
+    gap: 20px;  
+    align-content: start;  
+    padding: 10px 10px
+}
